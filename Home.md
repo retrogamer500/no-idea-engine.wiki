@@ -26,6 +26,5 @@ Documentation is very much a work-in-progress.
 * [Signalling](https://github.com/retrogamer500/no-idea-engine/wiki/Signalling)
 * [Shapes](https://github.com/retrogamer500/no-idea-engine/wiki/Shapes)
 * Entities
-    * Entity Component System Overview
-        * Components
-        * Systems
+    * Components
+    * Systems
