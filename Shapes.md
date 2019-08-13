@@ -8,7 +8,7 @@ If an entity contains a [collision component](https://github.com/retrogamer500/n
 
 This collision mask can be offset from the origin of the entity by calling `entity.setShapeOffsetX(5.0)` or `entity.setShapeOffsetY(5.0)`.
 
-With the mask set up, then any calls to the entity's collision methods like collidesWith, getCollision, getCollisionAt, getCollisions, or getCollisionsAt will return whether this entity intersects other entities in the scene.
+With the mask set up, then any calls to the entity's collision methods like `collidesWith`, `getCollision`, `getCollisionAt`, `getCollisions`, or `getCollisionsAt` will return whether this entity intersects other entities in the scene.
 
 ## Creating a new shape
 
