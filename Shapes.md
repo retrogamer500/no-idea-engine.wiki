@@ -1,6 +1,6 @@
 When using the built-in collision detection, the entity's collision component's shape is tested against all other entities in the scene. The engine contains a limited number of shapes, however a user is always able to specify their own shapes and how that shape is tested for intersection.
 
-Each shape contains variables describing its shape, as well as its current position in the scene. Every time an entity moves, its shape's position is updated.
+Each shape contains variables describing its shape, as well as its current position in the scene. Every time an entity moves, its shape's position is updated. Shapes can be tested for intersection against each other directly by calling `boolean collides = shape1.collidesWith(shape2);`.
 
 ## Shapes as Masks
 
