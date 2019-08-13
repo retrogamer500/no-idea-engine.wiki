@@ -21,6 +21,8 @@ Documentation is very much a work-in-progress.
     * Scenes
     * Loading Screens
     * Transitions
+    * Views
+    * Cameras
 * [Signalling](https://github.com/retrogamer500/no-idea-engine/wiki/Signalling)
 * [Shapes](https://github.com/retrogamer500/no-idea-engine/wiki/Shapes)
 * Entities
