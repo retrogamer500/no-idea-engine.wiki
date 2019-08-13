@@ -10,7 +10,7 @@ This collision mask can be offset from the origin of the entity by calling `enti
 
 With the mask set up, then any calls to the entity's collision methods like `collidesWith`, `getCollision`, `getCollisionAt`, `getCollisions`, or `getCollisionsAt` will return whether this entity intersects other entities in the scene.
 
-## Creating a new shape
+## Creating a New Shape
 
 To create a shape, simply extend [Shape.java](https://github.com/retrogamer500/no-idea-engine/blob/master/src/main/java/net/loganford/noideaengine/shape/Shape.java). You will have to implement methods for retrieving a bounding box and setting the position. Then you can specify an IntersectionHandler which determines how to check for intersection between two shapes.
 
