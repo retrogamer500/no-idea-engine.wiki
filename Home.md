@@ -28,3 +28,4 @@ Documentation is very much a work-in-progress.
 * Entities
     * Components
     * Systems
+* Alarms
