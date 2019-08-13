@@ -2,6 +2,14 @@ When using the built-in collision detection, the entity's collision component's 
 
 Each shape contains variables describing its shape, as well as its current position in the scene. Every time an entity moves, its shape's position is updated.
 
+## Shapes as Masks
+
+If an entity contains a [collision component](https://github.com/retrogamer500/no-idea-engine/blob/master/src/main/java/net/loganford/noideaengine/state/entity/components/BasicCollisionComponent.java) (which it does by default), You can set the entities collision mask by calling `entity.setShape(shape)`. If the entity has a sprite, you can automatically give the entity a rectangular collision shape the same size as the sprite by calling `entity.createMaskFromSprite()`.
+
+This collision mask can be offset from the origin of the entity by calling `entity.setShapeOffsetX(5.0)` or `entity.setShapeOffsetY(5.0)`.
+
+With the mask set up, then any calls to the entity's collision methods like collidesWith, getCollision, getCollisionAt, getCollisions, or getCollisionsAt will return whether this entity intersects other entities in the scene.
+
 ## Creating a new shape
 
 To create a shape, simply extend [Shape.java](https://github.com/retrogamer500/no-idea-engine/blob/master/src/main/java/net/loganford/noideaengine/shape/Shape.java). You will have to implement methods for retrieving a bounding box and setting the position. Then you can specify an IntersectionHandler which determines how to check for intersection between two shapes.
