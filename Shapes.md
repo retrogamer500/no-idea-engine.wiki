@@ -31,4 +31,4 @@ This IntersectionHandler manages intersection between two different shapes, a po
 
 This call to ShapeIntersectionEngine is within a static block at the bottom of Point.java. You can make this method call from anywhere as long as you add the handler prior to checking for intersections between that particular pair of shapes. Remember that this handler just needs to be set up once per shape-pair.
 
-If the engine tries to check for intersections between two shapes which do not have a handler set up, then the intersection check will always return false.
+If the engine tries to check for intersections between two shapes which do not have a handler set up, then the intersection check will always return false. Handlers are associative-- if a handler exists between two shapes, then `a.collidesWith(b)` will use the same handler as `b.collidesWith(a)`.
