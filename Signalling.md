@@ -16,15 +16,15 @@ When you are no longer interested into an entity, you can call the signal's `uns
 
 Entity objects contain a list of existing signals which you may subscribe to:
 
-### entity.getComponentAddedSignal()
+#### entity.getComponentAddedSignal()
 This signal is triggered when a component is added to the entity.
-### entity.getComponentRemovedSignal()
+#### entity.getComponentRemovedSignal()
 This signal is triggered when a component is removed from the entity.
-### entity.getDepthChangedSignal()
+#### entity.getDepthChangedSignal()
 This signal is triggered when the depth of the entity changes.
-### entity.getDestructionSignal()
+#### entity.getDestructionSignal()
 This signal is triggered when the entity is destroyed.
-### entity.getBeforeMotionSignal()
+#### entity.getBeforeMotionSignal()
 This signal is called before the entity is moved, or before the entity's collision mask or offset is modified.
-### entity.getAfterMotionSignal()
+#### entity.getAfterMotionSignal()
 This signal is called after the entity is moved, or after the entity's collision mask or offset is modified.
