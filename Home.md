@@ -13,7 +13,7 @@ Documentation is very much a work-in-progress.
     * Models
     * Audio
     * Scripts
-    * Entities
+    * Scripted Entities
 * Input
 * The Window
 * Primitive Rendering
