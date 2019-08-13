@@ -3,6 +3,7 @@ Welcome to the no-idea-engine wiki!
 Documentation is very much a work-in-progress.
 
 * Game
+* The Window
 * Configuration
 * Resources
     * Textures
@@ -15,7 +16,6 @@ Documentation is very much a work-in-progress.
     * Scripts
     * Scripted Entities
 * Input
-* The Window
 * Primitive Rendering
 * Game States
     * Scenes
