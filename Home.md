@@ -1,3 +1,5 @@
+![no-idea-engine logo](https://i.imgur.com/mUDIVjH.png)
+
 Welcome to the no-idea-engine wiki!
 
 Documentation is very much a work-in-progress.
