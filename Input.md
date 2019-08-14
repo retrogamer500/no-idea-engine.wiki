@@ -14,5 +14,5 @@ Note that the mouse position methods here return the mouse position relative to 
 * `disable()`: Disables input for the rest of the frame.
 * `getMouseX()` and `getMouseY()`: Returns the X and Y position of the mouse in the window.
 * `getMouseXLast()` and `getMouseYLast()`: Returns the X and Y positions of the mouse in the previous frame.
-* `getMouseDeltaX()` and getMouseDeltaY(): If the mouse is captured by the window, returns how much the the mouse has been moved since the previous frame. Useful for implementing mouse look. If the mouse is not captured, these methods will always return 0.
+* `getMouseDeltaX()` and `getMouseDeltaY()`: If the mouse is captured by the window, returns how much the the mouse has been moved since the previous frame. Useful for implementing mouse look. If the mouse is not captured, these methods will always return 0.
 * `getGlfwMouseX()` and `getGlfwMouseY()`: Returns the raw position of the mouse within the window. These methods may return different values within the same frame if the mouse is moved while the frame is being updated.
