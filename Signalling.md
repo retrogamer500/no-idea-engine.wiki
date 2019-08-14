@@ -8,9 +8,9 @@ To fire off a signal, call the signal's `dispatch` method and pass in the messag
 
 ## Listeners
 
-If you have a class which you wish to subscribe to these signals, then extend the [Listener](https://github.com/retrogamer500/no-idea-engine/blob/master/src/main/java/net/loganford/noideaengine/utils/messaging/Listener.java) interface. Then subscribe to a signal like `entity.getAfterMotionSignal().subscribe(this);`. Then in the implemented `receive` method, handle what needs to be done when the signal is received.
+If you have a class which you wish to subscribe to these signals, then extend the [Listener](https://github.com/retrogamer500/no-idea-engine/blob/master/src/main/java/net/loganford/noideaengine/utils/messaging/Listener.java) interface. Then subscribe to a signal with `entity.getAfterMotionSignal().subscribe(this);`. Then in the implemented `receive` method, handle what needs to be done when the signal is received.
 
-When you are no longer interested into an entity, you can call the signal's `unsubscribe` method. Internally, the signal contains a list of weak references to subscribed listeners. This way, if other references to the listener are removed, the listener will be garbage collected even if subscriptions are still active.
+Internally, the signal contains a list of weak references to subscribed listeners. This way, if other references to the listener are removed, the listener will be garbage collected even if subscriptions are still active. However, it still is best practices to call the signal's `unsubscribe` method when you are no longer in receiving events.
 
 ## Existing Signals Within Entity
 
