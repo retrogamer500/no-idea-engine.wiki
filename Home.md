@@ -13,8 +13,9 @@ Documentation is very much a work-in-progress.
     * Shaders
     * Models
     * Audio
-    * Scripts
-    * Scripted Entities
+    * Scripts (To be developed)
+    * Scripted Entities (To be developed)
+    * Tiled Levels (To be developed)
 * [Input](https://github.com/retrogamer500/no-idea-engine/wiki/Input)
 * Primitive Rendering
 * Game States
@@ -24,6 +25,7 @@ Documentation is very much a work-in-progress.
     * Views
     * Cameras
     * UI Layers
+    * Tilesets and Backgrounds
 * [Signalling](https://github.com/retrogamer500/no-idea-engine/wiki/Signalling)
 * [Shapes](https://github.com/retrogamer500/no-idea-engine/wiki/Shapes)
 * Entities
