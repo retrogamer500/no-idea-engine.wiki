@@ -15,7 +15,7 @@ Documentation is very much a work-in-progress.
     * Audio
     * Scripts
     * Scripted Entities
-* Input
+* [Input](https://github.com/retrogamer500/no-idea-engine/wiki/Input)
 * Primitive Rendering
 * Game States
     * Scenes
