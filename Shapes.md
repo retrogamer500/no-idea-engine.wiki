@@ -20,12 +20,12 @@ To create a shape, simply extend [Shape.java](https://github.com/retrogamer500/n
 
 Here is an example of an IntersectionHandler from [Point.java](https://github.com/retrogamer500/no-idea-engine/blob/master/src/main/java/net/loganford/noideaengine/shape/Point.java):
 
-````
+```java
 ShapeIntersectionEngine.addHandler(Point.class, Circle.class, (point, circle) ->
     MathUtils.distanceSqr(circle.getX(), circle.getY(), point.getX(), point.getY()) <=
     (circle.getRadius()) * (circle.getRadius())
 );
-````
+```
 
 This IntersectionHandler manages intersection between two different shapes, a point and a circle. Note that handlers can also be set up to handle the intersection between two of the same shape. The final argument is an IntersectionHandler object, which here is written as a lambda.
 
