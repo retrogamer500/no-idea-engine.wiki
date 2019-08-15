@@ -1,6 +1,9 @@
 ## Method Documentation
 #### General Methods
 * `destroy()`: Destroys the entity.
+* `getAlarms()`: Returns an alarm system which may be used to execute logic at a future time.
+* `getGame()` and `getScene()`: Access the current game and scene.
+* `isPersistent()` and `setPersistent(boolean persistent)`: Marks the entity as persistent. Persistent entities are transferred to the next scene unless they are destroyed.
 * `getDepth()` and `setDepth(float depth)`: Gets and sets the depth of the entity.
 * `nearest(Class<C> clazz)`: Returns the nearest entity of a particular class.
 * `furthest(Class<C> clazz)`: Returns the furthest entity of a particular class.
