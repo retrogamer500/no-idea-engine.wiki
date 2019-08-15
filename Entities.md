@@ -32,16 +32,12 @@ To use these methods, the entity must have an AbstractPositionComponent as a com
 * `getX()` and `setX(float x)`: Sets the x position, in world coordinates.
 * `getY()` and `setY(float y)`: Sets the y position, in world coordinates.
 * `getZ()` and `setZ(float z)`: Sets the z position, in world coordinates.
-* `setPos(float x, float y)`: Sets the entity's position in 2D space. This method is _very slightly_ faster than calling setX and setY separately.
+* `setPos(float x, float y)`: Sets the entity's position in 2D space. This method is _very slightly_ faster than calling setX and setY separately. The reason for this is that the scene's broadphase collision system receives updates whenever an entity is repositioned, and by calling this method, you will only have to update the broadphase once.
 * `setPos(float x, float y, float z)`: Sets the entity's position in 3D space.
 #### Collision Methods
-* ``:
-* ``:
-* ``:
-* ``:
-* ``:
-* ``:
-* ``:
-* ``:
-* ``:
-* ``:
+To use these methods, the entity must have a BasicCollisionComponent as a component. Once again, this is populated by default so it's not something you should need to worry about unless you decide to remove that component.
+* `getShape()` and `setShape(Shape shape)`:
+* `getShapeOffsetX()` and `setShapeOffetX(float x)`: Sets the shape's offset from the origin of the entity.
+* `getShapeOffsetY()` and `setShapeOffetY(float y)`: Sets the shape's offset from the origin of the entity.
+* `getShapeOffsetZ()` and `setShapeOffetZ(float z)`: Sets the shape's offset from the origin of the entity.
+* `createMaskFromSprite()`: If the entity has a sprite, this method sets the entity's mask to be a rectangle which encompasses its current sprite.
