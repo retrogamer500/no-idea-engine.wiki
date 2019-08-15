@@ -8,6 +8,7 @@ An entity may be marked as persistent by calling `setPersistent(boolean persiste
 
 If the next game state is not a scene or a scene that isn't compatible with the entity's generics, then the entity will not be added. It will instead sit on this list maintained by the game until the state gets changed to where the entity can be added back.
 ## Collisions and Masks
+In order for this entity to collide and be collided with, it must have a collision mask. This can be set by calling either `setShape(Shape shape)`, or `createMaskFromSprite()`. For more information, check the wiki page on [shapes](https://github.com/retrogamer500/no-idea-engine/wiki/Shapes).
 ## Event Order and Depth
 When an entity is added, or destroyed, the onCreate or onDestroy methods get called immediately.
 
