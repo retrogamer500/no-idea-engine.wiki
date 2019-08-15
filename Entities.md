@@ -14,7 +14,7 @@ When an entity is added, or destroyed, the onCreate or onDestroy methods get cal
 
 When a scene starts, the onCreate method is called for every entity before the beginScene method.
 
-Every step, the following events take place in this order:
+Every frame, the following events take place in this order:
 1. beforeStep
 2. step
 3. afterStep
