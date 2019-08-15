@@ -4,8 +4,25 @@ The most important methods to an entity are the [event methods](https://github.c
 
 Of course, entities are useless unless they have been added to the scene. So after calling the constructor on a new entity, remember to call `scene.add(entity)` in order to actually place the entity into the scene.
 ## Persistence
+An entity may be marked as persistent by calling `setPersistent(boolean persistent)`. When the game state changes, the entity will be added to a list of persistent entities maintained by the game. Then, when the next scene starts, as long as the entity's generics show that the entity can be added back into the scene, the entity will be placed into the new scene.
+
+If the next game state is not a scene or a scene that isn't compatible with the entity's generics, then the entity will not be added. It will instead sit on this list maintained by the game until the state gets changed to where the entity can be added back.
 ## Collisions and Masks
 ## Event Order and Depth
+When an entity is added, or destroyed, the onCreate or onDestroy methods get called immediately.
+
+When a scene starts, the onCreate method is called for every entity before the beginScene method.
+
+Every step, the following events take place in this order:
+1. beforeStep
+2. step
+3. afterStep
+4. render
+
+The order that each entity has their method called is determined by the depth of the entity. Entities with a greater depth are stepped and rendered first. When an entity's depth is modified, this will not take into effect until the next frame.
+
+If you take advantage of the entity-component-system functionality, every system is executed between the beforeStep and step events.
+
 ## Method Documentation
 #### General Methods
 * `getSprite()` and `setSprite(Sprite sprite)`: Sets the entity's sprite. By default, the render method will draw this sprite as long as it is not null.
