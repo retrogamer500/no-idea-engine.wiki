@@ -28,4 +28,20 @@ These methods are called by the scene and may be overridden in subclasses to imp
 * `getComponents()`: Returns an immutable map containing all the components.
 * `getComponent(Class<C> clazz)`: Retrieves a component, or null of it doesn't belong to this entity.
 #### Position Methods
+To use these methods, the entity must have an AbstractPositionComponent as a component. By default, an entity has one, so no need to worry unless you decide to really customize how things work.
+* `getX()` and `setX(float x)`: Sets the x position, in world coordinates.
+* `getY()` and `setY(float y)`: Sets the y position, in world coordinates.
+* `getZ()` and `setZ(float z)`: Sets the z position, in world coordinates.
+* `setPos(float x, float y)`: Sets the entity's position in 2D space. This method is _very slightly_ faster than calling setX and setY separately.
+* `setPos(float x, float y, float z)`: Sets the entity's position in 3D space.
 #### Collision Methods
+* ``:
+* ``:
+* ``:
+* ``:
+* ``:
+* ``:
+* ``:
+* ``:
+* ``:
+* ``:
