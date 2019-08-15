@@ -64,3 +64,14 @@ To use these methods, the entity must have a BasicCollisionComponent as a compon
 * `getShapeOffsetY()` and `setShapeOffetY(float y)`: Sets the shape's offset from the origin of the entity.
 * `getShapeOffsetZ()` and `setShapeOffetZ(float z)`: Sets the shape's offset from the origin of the entity.
 * `createMaskFromSprite()`: If the entity has a sprite, this method sets the entity's mask to be a rectangle which encompasses its current sprite.
+* `collidesWith(Class<? extends Entity> clazz)`: Returns a boolean whether there is a collision with a certain type of entity.
+* `getCollision(Class<C> clazz)`: Returns an entity of a certain type which collides with this entity. Otherwise, if no entity collides with the caller, returns null.
+* `getCollisionAt(Class<C> clazz, float x, float y)`: Returns an entity which collides with this one, assuming that this entity is moved to a certain location.
+* `getCollisionAt(Class<C> clazz, float x, float y, float z)`: Same as above, but in 3D.
+* `getCollisions(Class<C> clazz)`: Returns a list of entities of a certain type which collide with the caller.
+* `getCollisionsAt(Class<C> clazz, float x, float y)`: Returns a list of entities which collide with this one, assuming that this entity is moved to a certain location.
+* `getCollisionsAt(Class<C> clazz, float x, float y, float z)`: Same as above, but in 3D.
+* `placeMeeting(Class<? extends Entity> clazz, float x, float y)`: Returns whether a collision would occur at a certain location.
+* `placeMeeting(Class<? extends Entity> clazz, float x, float y, float z)`: Same as above, but in 3D.
+* `placeFree(Class<? extends Entity> clazz, float x, float y)`: Returns whether a certain location is free from collisions.
+* `placeFree(Class<? extends Entity> clazz, float x, float y, float z)`: Same as above, but in 3D.
