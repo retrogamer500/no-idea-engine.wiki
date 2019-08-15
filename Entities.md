@@ -1,4 +1,4 @@
-Entities are one of the most important parts of both the engine, and your game. They can be used to represent just about anything in your game world. To create a new type of entity, simply create a subclass. Then override any methods where you want to add custom behavior.
+[Entities](https://github.com/retrogamer500/no-idea-engine/blob/master/src/main/java/net/loganford/noideaengine/state/entity/Entity.java) are one of the most important parts of both the engine, and your game. They can be used to represent just about anything in your game world. To create a new type of entity, simply create a subclass. Then override any methods where you want to add custom behavior.
 
 The most important methods to an entity are the [event methods](https://github.com/retrogamer500/no-idea-engine/wiki/Entities#event-methods). These are called by the engine either every frame, or when certain events happen, such as when the entity is created or destroyed. Most of your logic will happen in these methods, so carefully read the documentation below.
 
