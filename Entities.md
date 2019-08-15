@@ -1,8 +1,14 @@
+Entities are one of the most important parts of both the engine, and your game. They can be used to represent just about anything in your game world. To create a new type of entity, simply create a subclass. Then override any methods where you want to add custom behavior.
+
+The most important methods to an entity are the event methods. These are called by the engine either every frame, or when certain events happen, such as when the entity is created or destroyed. Most of your logic will happen in these methods, so carefully read the documentation below.
+
+Of course, entities are useless unless they have been added to the scene. So after calling the constructor on a new entity, remember to call `scene.add(entity)` in order to actually place the entity into the scene.
 ## Persistence
 ## Collisions and Masks
 ## Event Order and Depth
 ## Method Documentation
 #### General Methods
+* `getSprite()` and `setSprite(Sprite sprite)`: Sets the entity's sprite. By default, the render method will draw this sprite as long as it is not null.
 * `destroy()`: Destroys the entity.
 * `getAlarms()`: Returns an alarm system which may be used to execute logic at a future time.
 * `getGame()` and `getScene()`: Access the current game and scene.
