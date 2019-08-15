@@ -4,9 +4,9 @@ Note that the mouse position methods here return the mouse position relative to 
 
 ## Method Documentation
 
-* `mousePressed(int key)`: Checks if a certain mouse button has been pressed within the last frame.
-* `mouseReleased(int key)`: Checks if a certain mouse button has been released within the last frame.
-* `mouseDown(int key)`: Checks if a certain mouse button is being held down.
+* `mousePressed(int button)`: Checks if a certain mouse button has been pressed within the last frame.
+* `mouseReleased(int button)`: Checks if a certain mouse button has been released within the last frame.
+* `mouseDown(int button)`: Checks if a certain mouse button is being held down.
 * `keyPressed(int key)`: Checks if the key with a certain key code has been pressed within the last frame.
 * `keyReleased(int key)`: Checks if the key with a certain key code has been released within the last frame.
 * `keyDown(int key)`: Checks if the key with a certain key code is being held down.
