@@ -12,10 +12,6 @@
 * `nearest(Class<C> clazz, int count)`: Returns a list of the nearest N entities of a particular class.
 * `distance(Entity other)`: Returns the distance between this entity and another.
 * `distanceSqr(Entity other)`: Returns the square of the distance between this entity and another.
-* `addComponent(Component component)`: Adds a component to this entity.
-* `removeComponent(Component component)`: Removes a specific component from this entity.
-* `getComponents()`: Returns an immutable map containing all the components.
-* `getComponent(Class<C> clazz)`: Retrieves a component, or null of it doesn't belong to this entity.
 #### Event Methods
 These methods are called by the scene and may be overridden in subclasses to implement custom behavior. When overriding these classes, you should always call the super method unless you really know what you are doing.
 * `onCreate(G game, S scene)`: This method is called immediately after the entity is placed in the room. It is recommended that you place most of your creation logic here, rather than the constructor.
@@ -26,5 +22,10 @@ These methods are called by the scene and may be overridden in subclasses to imp
 * `render(G game, S scene, Renderer renderer)`:
 * `beginScene(G game, S scene)`: This method is called only for entities which are added to the scene in the scene's `beginState(G game)` method. Note that this method gets called on persistent entities when the get moved into a new scene.
 * `endScene(G game, S scene)`: Called on every remaining entity when the scene finally ends.
+#### Entity-Component-System Methods
+* `addComponent(Component component)`: Adds a component to this entity.
+* `removeComponent(Component component)`: Removes a specific component from this entity.
+* `getComponents()`: Returns an immutable map containing all the components.
+* `getComponent(Class<C> clazz)`: Retrieves a component, or null of it doesn't belong to this entity.
 #### Position Methods
 #### Collision Methods
