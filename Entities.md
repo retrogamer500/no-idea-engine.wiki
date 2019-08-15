@@ -1,3 +1,5 @@
+## Persistence
+## Depth and Event Order
 ## Method Documentation
 #### General Methods
 * `destroy()`: Destroys the entity.
