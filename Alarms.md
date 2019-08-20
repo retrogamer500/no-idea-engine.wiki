@@ -2,6 +2,8 @@ Alarms are an easy way to execute an action after a set period of time. Alarms m
 
 Time only passes for an alarm if the game, game state, or entity is active. For example, if an entity is destroyed, then the alarm will no longer tick and its action will not execute. If an alarm has not been triggered, but you wish to permanently disable it, you can call `alarm.setActive(false)`.
 
+Once an alarm is set as inactive, it will be removed from the alarm system. It will not tick again until it is both enabled, and added back to the alarm system.
+
 ## Creating an Alarm
 
 There are several ways to create an alarm. Note that the examples below create an alarm associated with an entity, but it is just as easy to add an alarm to a game or a state.
