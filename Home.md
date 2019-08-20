@@ -31,4 +31,4 @@ Documentation is very much a work-in-progress.
 * [Entities](https://github.com/retrogamer500/no-idea-engine/wiki/Entities)
     * Components
     * Systems
-* Alarms
+* [Alarms](https://github.com/retrogamer500/no-idea-engine/wiki/Alarms)
