@@ -7,12 +7,14 @@ Time only passes for an alarm if the game, game state, or entity is active. For 
 There are several ways to create an alarm. Note that the examples below create an alarm associated with an entity, but it is just as easy to add an alarm to a game or a state.
 
 ```java
+//Shorthand way to create an alarm
 entity.getAlarmSystem().add(100, ()->{
     System.out.println("Alarm triggered!");
 });
 ```
 
 ```java
+//Explicitly creating an alarm, the second parameter is whether it should repeat or not
 Alarm alarm = new Alarm(100, false, ()->{
     System.out.println("Alarm triggered!");
 });
@@ -24,6 +26,7 @@ entity.getAlarmSystem().add(alarm);
 These alarms will repeat until either they are manually deactivated, or the game, entity or scene ends.
 
 ```java
+//The second parameter marks the alarm as repeatable
 entity.getAlarmSystem().add(100, true, ()->{
     System.out.println("Alarm triggered!");
 });
