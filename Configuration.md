@@ -60,7 +60,7 @@ If you wish to obtain the whole filename string, then you can access it with {0}
 
 ## Resource Mappers
 
-This section will delve into the specifics on how the game converts the filename from the game.json file into data. The game contains a default ResourceMapper which is used for this conversion. This mapper converts the filename string from the configuration file into an actual file. This mapper assumes that the filename is a subdirectory of the game's current directory.
+The game contains a default ResourceMapper which is used for converting filenames within the game.json into actual files which may be used to load data. This mapper converts the filename string from the configuration file into an actual file. This mapper assumes that the filename is a subdirectory of the game's current directory.
 
 By using a different resource mapper, it is possible to load resources from zip files, or from within your games.
 
