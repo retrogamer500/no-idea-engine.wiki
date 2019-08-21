@@ -5,7 +5,7 @@ Documentation is very much a work-in-progress.
 * Game
 * The Window
 * [Configuration](https://github.com/retrogamer500/no-idea-engine/wiki/Configuration)
-* Resources
+* [Resources](https://github.com/retrogamer500/no-idea-engine/wiki/Resources)
     * Textures
     * Images
     * Sprites
