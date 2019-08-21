@@ -35,7 +35,7 @@ Below is a sample game.json file. This particular file contains three different 
 
 ## Keys and Resource Managers
 
-Each resource has a [ResourceManager](https://github.com/retrogamer500/no-idea-engine/blob/master/src/main/java/net/loganford/noideaengine/resources/ResourceManager.java) which can be used to access the resource. Each one also has a property called "key" defined in the game.json. This string is what is used to reference them from within the game. For example, to obtain a reference to the image defined above, you can call `game.getImageManager().get("test)`. These keys should be unique across their type of resource.
+Each resource has a [ResourceManager](https://github.com/retrogamer500/no-idea-engine/blob/master/src/main/java/net/loganford/noideaengine/resources/ResourceManager.java) which can be used to access the resource. Each one also has a property called "key" defined in the game.json. This string is what is used to reference them from within the game. For example, to obtain a reference to the image defined above, you can call `game.getImageManager().get("test")`. These keys should be unique across their type of resource.
 
 ## Filename Globbing
 
