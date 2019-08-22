@@ -56,5 +56,4 @@ If you wish to obtain the whole filename string, then you can access it with {0}
 
 ## Loading Additional Configuration Files
 
-
-
+There are a few reasons why you might want to load multiple configuration files. One example is if you wish to add modding support. You can load additional configurations by calling `game.getConfigurationLoader().load(ResourceMapper resourceMapper, DataSource configSource)`. You should do this in the game's loadConfiguration() method. You will have to provide your own resource mapper and a data source which points to the configuration file that you wish to load.
