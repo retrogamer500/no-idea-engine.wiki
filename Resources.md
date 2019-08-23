@@ -9,3 +9,5 @@ The game contains a default ResourceMapper which is used for converting filename
 By using a different resource mapper, it is possible to load resources from zip files, or from within your games. You may change the resource mapper by calling `game.setResourceMapper(ResourceMapper mapper)` anytime before the game's run method is called.
 
 ## Resource Groups
+
+Every resource belongs to a loading group. Unless otherwise specified, the default loading group is 0.
