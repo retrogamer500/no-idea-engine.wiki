@@ -13,7 +13,7 @@ Documentation is very much a work-in-progress.
     * Shaders
     * Models
     * Audio
-    * Scripts (To be developed)
+    * Scripts
     * Scripted Entities (To be developed)
     * Tiled Levels (To be developed)
 * [Input](https://github.com/retrogamer500/no-idea-engine/wiki/Input)
