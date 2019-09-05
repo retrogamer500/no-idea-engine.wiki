@@ -41,6 +41,8 @@ Calling `Java.extend` will return a Java Class object.
 
 When overriding a Java method, you can call the parent class's method by calling `Java.superCall()`. This function always has zero parameters. When the parent class's method is called, the same parameters which are passed in the JavaScript method will be passed into the Java method. For an example, see above.
 
+Calling this method outside of an overridden method will either result in an exception or undefined behavior.
+
 ### Creating instances of Java classes in JavaScript
 
 The `new` keyword can be used within JavaScript. See [here](https://github.com/graalvm/graaljs/blob/master/docs/user/JavaInterop.md#constructing-java-objects). Keep in mind that the constructor must be marked with the @Scriptable annotation.
