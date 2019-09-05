@@ -4,9 +4,9 @@ Each resource has a [ResourceManager](https://github.com/retrogamer500/no-idea-e
 
 ## Resource Mappers
 
-The game contains a default ResourceMapper which is used for converting filenames within the game.json into actual files which may be used to load data. This mapper converts the filename string from the configuration file into an actual file. This mapper assumes that the filename is a subdirectory of the game's current directory.
+The game contains a default ResourceMapper. ResourceMappers are used for converting filenames within the game.json into sources of data. This default resource mapper assumes that the filename is a subdirectory of the game's current directory.
 
-By using a different resource mapper, it is possible to load resources from zip files, or from within your games. You may change the resource mapper by calling `game.setResourceMapper(ResourceMapper mapper)` anytime before the game's run method is called.
+By using a different resource mapper, it is possible to load resources from zip files, or from within your game's JAR file. You may change the resource mapper by calling `game.setResourceMapper(ResourceMapper mapper)` anytime before the game's run method is called.
 
 ## Resource Groups
 
