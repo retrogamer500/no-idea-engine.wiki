@@ -20,7 +20,7 @@ function getClass() {
     return Java.extend(ScriptedEntity, {
         i: 42,
         onCreate: function(game, scene) {
-            Java.superCall();
+            Java.call();
             print(this.i);
             this.setPos(500 * Math.random(), 500 * Math.random());
             this.setSprite(game.getSpriteManager().get('test_sprite'));
@@ -37,9 +37,9 @@ Class methods and fields may be accessed using the `this` keyword, as long as ei
 
 Calling `Java.extend` will return a Java Class object.
 
-#### `Java.superCall`
+#### `Java.call`
 
-When overriding a Java method, you can call the parent class's method by calling `Java.superCall()`. This function always has zero parameters. When the parent class's method is called, the same parameters which are passed in the JavaScript method will be passed into the Java method. For an example, see above.
+When overriding a Java method, you can call the parent class's method by calling `Java.call()`. This function always has zero parameters. When the parent class's method is called, the same parameters which are passed in the JavaScript method will be passed into the Java method. For an example, see above.
 
 Calling this method outside of an overridden method will either result in an exception or undefined behavior.
 
