@@ -14,8 +14,7 @@ Documentation is very much a work-in-progress.
     * Models
     * Audio
     * Scripts
-    * Scripted Entities (To be developed)
-    * Tiled Levels (To be developed)
+        * JavaScript
 * [Input](https://github.com/retrogamer500/no-idea-engine/wiki/Input)
 * Primitive Rendering
 * Game States
