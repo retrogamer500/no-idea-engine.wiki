@@ -10,7 +10,7 @@ Works similar to Nashorn or Graal. Returns a java Class object based on a fully 
 
 #### `Java.extend`
 
-Works similar to Nashorn. Calling this allows you to dynamically extend existing Java classes. Example:
+Works similar to Nashorn but with many enhancements. Calling this allows you to dynamically extend existing Java classes. Example:
 
 ```javascript
 'use strict';
