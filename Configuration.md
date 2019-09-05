@@ -54,6 +54,24 @@ Each time any of these wildcard features are used, the text which the wildcard c
 
 If you wish to obtain the whole filename string, then you can access it with {0}.
 
+## Resource Tags
+
+Each resource may have a list of tags defined in the configuration file. A tag is a key-value pair. Here is an example:
+
+```json
+"tags": [
+  {
+    "key":"testKey",
+    "value":"testValue"
+  },
+  {
+    "key":"anotherTestKey",
+    "value":"testValue"
+  }
+]
+```
+These tags may be used to assign special properties to a resource. They can be used to, for example, load a list of sprites with a certain tag.
+
 ## Loading Additional Configuration Files
 
 There are a few reasons why you might want to load multiple configuration files. One example is if you wish to add modding support. You can load additional configurations by calling `game.getConfigurationLoader().load(ResourceMapper resourceMapper, DataSource configSource)`. You should do this in the game's loadConfiguration() method. You will have to provide your own resource mapper and a data source which points to the configuration file that you wish to load.
