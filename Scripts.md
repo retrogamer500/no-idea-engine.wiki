@@ -14,7 +14,7 @@ Scripts are a resource which can be used to execute code stored in files. They c
 
 * `filename` **(required)**: Filename of the resource. May be [globbed](https://github.com/retrogamer500/no-idea-engine/wiki/Configuration#filename-globbing).
 * `key` **(required)**: [Key](https://github.com/retrogamer500/no-idea-engine/wiki/Resources#keys-and-resource-managers) used to retrieve the resource from the resource manager.
-* `group`: [Loading group](https://github.com/retrogamer500/no-idea-engine/wiki/Resources#resource-groups) of the resource.
+* `group` (default 0): [Loading group](https://github.com/retrogamer500/no-idea-engine/wiki/Resources#resource-groups) of the resource.
 
 ## Resource Manager
 
