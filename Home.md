@@ -14,7 +14,7 @@ Documentation is very much a work-in-progress.
     * Models
     * Audio
     * Scripts
-        * JavaScript
+        * [JavaScript](https://github.com/retrogamer500/no-idea-engine/wiki/JavaScript)
 * [Input](https://github.com/retrogamer500/no-idea-engine/wiki/Input)
 * Primitive Rendering
 * Game States
