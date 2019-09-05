@@ -13,7 +13,7 @@ Documentation is very much a work-in-progress.
     * Shaders
     * Models
     * Audio
-    * Scripts
+    * [Scripts](https://github.com/retrogamer500/no-idea-engine/wiki/Scripts)
         * [JavaScript](https://github.com/retrogamer500/no-idea-engine/wiki/JavaScript)
 * [Input](https://github.com/retrogamer500/no-idea-engine/wiki/Input)
 * Primitive Rendering
