@@ -18,7 +18,7 @@ Scripts are a resource which can be used to execute code stored in files. They c
 
 ## Resource Manager
 
-Scripts use the game's script manager. Example: `Script script = game.getScriptManager.get("test");`;
+Scripts use the game's script manager. Example: `Script script = game.getScriptManager.get("test");`.
 
 ## Script Engines
 
