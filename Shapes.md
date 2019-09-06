@@ -21,7 +21,7 @@ To create a shape, simply extend [Shape.java](https://github.com/retrogamer500/n
 Here is an example of an IntersectionHandler from [Point.java](https://github.com/retrogamer500/no-idea-engine/blob/master/src/main/java/net/loganford/noideaengine/shape/Point.java):
 
 ```java
-ShapeIntersectionEngine.addHandler(Point.class, Circle.class, (point, circle) ->
+ShapeIntersectionEngine.getInstance().addIntersectionHandler(Point.class, Circle.class, (point, circle) ->
     MathUtils.distanceSqr(circle.getX(), circle.getY(), point.getX(), point.getY()) <=
     (circle.getRadius()) * (circle.getRadius())
 );
