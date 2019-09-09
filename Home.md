@@ -1,6 +1,6 @@
 Welcome to the no-idea-engine wiki!
 
-## Overview
+## Structured Overview
 Documentation is very much a work-in-progress.
 
 * Game
@@ -16,6 +16,7 @@ Documentation is very much a work-in-progress.
     * Audio
     * [Scripts](https://github.com/retrogamer500/no-idea-engine/wiki/Scripts)
         * [JavaScript](https://github.com/retrogamer500/no-idea-engine/wiki/JavaScript)
+    * Scripted Entities
 * [Input](https://github.com/retrogamer500/no-idea-engine/wiki/Input)
 * Primitive Rendering
 * Game States
@@ -35,4 +36,4 @@ Documentation is very much a work-in-progress.
 
 ## Additional Notes
 
-* On Allocations
+* [On Allocations](https://github.com/retrogamer500/no-idea-engine/wiki/On-Allocations)
