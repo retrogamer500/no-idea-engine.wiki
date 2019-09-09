@@ -10,6 +10,8 @@ This collision mask can be offset from the origin of the entity by calling `enti
 
 With the mask set up, then any calls to the entity's collision methods like `collidesWith`, `getCollision`, `getCollisionAt`, `getCollisions`, or `getCollisionsAt` will return whether this entity intersects other entities in the scene.
 
+Currently, modifying the fields of a collision mask on the fly isn't well supported. For example, modifying the width of a rectangular collision mask after it has been added to an entity will break the spacial partition collision broadphase. If you absolutely must do this, modify these fields between calls to the entity's beforeMotionSignal and afterMotionSignal.
+
 ## Creating a New Shape
 
 To create a shape, simply extend [Shape.java](https://github.com/retrogamer500/no-idea-engine/blob/master/src/main/java/net/loganford/noideaengine/shape/Shape.java). You will have to implement methods for retrieving a bounding box and setting the position. Then you can specify an IntersectionHandler which determines how to check for intersection between this shapes and any others that it should interact with.
