@@ -1,5 +1,6 @@
 Welcome to the no-idea-engine wiki!
 
+## Overview
 Documentation is very much a work-in-progress.
 
 * Game
@@ -31,3 +32,7 @@ Documentation is very much a work-in-progress.
     * Components
     * Systems
 * [Alarms](https://github.com/retrogamer500/no-idea-engine/wiki/Alarms)
+
+## Additional Notes
+
+* On Allocations
