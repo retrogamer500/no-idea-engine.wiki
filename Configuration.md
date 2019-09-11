@@ -33,9 +33,9 @@ Below is a sample game.json file. This particular file contains three different 
 }
 ```
 
-## Filename Globbing
+## Globbing
 
-If you don't wish to define each and every resource manually in the game.json file, you can take advantage of filename globbing. This feature can be used for every type of resource with a "filename" property. Here is an example of an image config defined using globbing:
+If you don't wish to define each and every resource manually in the game.json file, you can take advantage of filename globbing. To see which fields support globbing, look up the resource type in the documentation, or see which fields in the source code have a @GlobableField annotation. Here is an example of an image config defined using globbing:
 
 ```json
 {
@@ -44,7 +44,7 @@ If you don't wish to define each and every resource manually in the game.json fi
 }
 ```
 
-If the filename must begin with the string "glob:", then special syntax can be used to match multiple files. The syntax is defined as follows:
+If the field begins with the string "glob:", then special syntax can be used to match multiple files or keys. The syntax is defined as follows:
 
 * *: Matches any number of characters without crossing directory boundaries.
 * **: Matches any number of characters, potentially crossing directory boundaries.
@@ -52,7 +52,7 @@ If the filename must begin with the string "glob:", then special syntax can be u
 
 Each time any of these wildcard features are used, the text which the wildcard captures is stored in a capture group. This can be referenced using {1}, {2}, {3}, etc. in the other fields of the configuration. In the example above, the string {1} will be replaced by the text that the wildcard captures when it matches a file, since the wildcard is the first (and in this case, only) wildcard used.
 
-If you wish to obtain the whole filename string, then you can access it with {0}.
+If you wish to obtain the whole string, then you can access it with {0}.
 
 ## Resource Tags
 
