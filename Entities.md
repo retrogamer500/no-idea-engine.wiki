@@ -51,16 +51,17 @@ These methods are called by the scene and may be overridden in subclasses to imp
 * `getComponents()`: Returns an immutable map containing all the components.
 * `getComponent(Class<C> clazz)`: Retrieves a component, or null of it doesn't belong to this entity.
 #### Position Methods
-To use these methods, the entity must have an AbstractPositionComponent as a component. By default, an entity has one, so no need to worry unless you decide to really customize how things work.
+To use these methods, the entity must have an AbstractPositionComponent as a component. By default, an entity has one, so no need to worry unless you decide to really customize how things work. Many of the methods below which contain parameters for the X and Y position have versions which accept a Z parameter, plus another version which accepts a 3-vector.
+* `getPos()`: Retrieve a vector representing the entity's position in 3D space.
+* `setPos(Vector3fc v)`: Sets the entity's position based on a vector.
 * `getX()` and `setX(float x)`: Sets the x position, in world coordinates.
 * `getY()` and `setY(float y)`: Sets the y position, in world coordinates.
 * `getZ()` and `setZ(float z)`: Sets the z position, in world coordinates.
 * `setPos(float x, float y)`: Sets the entity's position in 2D space. This method is _very slightly_ faster than calling setX and setY separately. The reason for this is that the scene's broadphase collision system receives updates whenever an entity is repositioned, and by calling this method, you will only have to update the broadphase once.
-* `setPos(float x, float y, float z)`: Sets the entity's position in 3D space.
 * `move(float x, float y)`: Moves the entity by a relative amount.
-* `move(float x, float y, float z)`: Moves the entity by a relative amount in 3D.
+* `move(SweepResult result)`: Moves this entity to the intersection point as determined by a sweep test.
 #### Collision Methods
-To use these methods, the entity must have a BasicCollisionComponent as a component. Once again, this is populated by default so it's not something you should need to worry about unless you decide to remove that component.
+To use these methods, the entity must have a BasicCollisionComponent as a component. Once again, this is populated by default so it's not something you should need to worry about unless you decide to remove that component. As mentioned above, many of these methods have versions which accept 3 float coordinates, or 3-vectors.
 * `getShape()` and `setShape(Shape shape)`:
 * `getShapeOffsetX()` and `setShapeOffetX(float x)`: Sets the shape's offset from the origin of the entity.
 * `getShapeOffsetY()` and `setShapeOffetY(float y)`: Sets the shape's offset from the origin of the entity.
@@ -69,11 +70,8 @@ To use these methods, the entity must have a BasicCollisionComponent as a compon
 * `collidesWith(Class<? extends Entity> clazz)`: Returns a boolean whether there is a collision with a certain type of entity.
 * `getCollision(Class<C> clazz)`: Returns an entity of a certain type which collides with this entity. Otherwise, if no entity collides with the caller, returns null.
 * `getCollisionAt(Class<C> clazz, float x, float y)`: Returns an entity which collides with this one, assuming that this entity is moved to a certain location.
-* `getCollisionAt(Class<C> clazz, float x, float y, float z)`: Same as above, but in 3D.
 * `getCollisions(Class<C> clazz)`: Returns a list of entities of a certain type which collide with the caller.
 * `getCollisionsAt(Class<C> clazz, float x, float y)`: Returns a list of entities which collide with this one, assuming that this entity is moved to a certain location.
-* `getCollisionsAt(Class<C> clazz, float x, float y, float z)`: Same as above, but in 3D.
 * `placeMeeting(Class<? extends Entity> clazz, float x, float y)`: Returns whether a collision would occur at a certain location.
-* `placeMeeting(Class<? extends Entity> clazz, float x, float y, float z)`: Same as above, but in 3D.
 * `placeFree(Class<? extends Entity> clazz, float x, float y)`: Returns whether a certain location is free from collisions.
-* `placeFree(Class<? extends Entity> clazz, float x, float y, float z)`: Same as above, but in 3D.
+* `sweep(float vx, float vy, Class<E> clazz)`: Searches for intersections which would arise if you move the entity a certain amount. Returns a SweepResult object which contains the position of intersection, as well as methods for obtaining a reflection of the current velocity.
