@@ -34,3 +34,23 @@ This IntersectionHandler manages intersection between two different shapes, a po
 This call to ShapeIntersectionEngine is within a static block at the bottom of Point.java. You can make this method call from anywhere as long as you add the handler prior to checking for intersections between that particular pair of shapes. Remember that this handler just needs to be set up once per shape-pair.
 
 If the engine tries to check for intersections between two shapes which do not have a handler set up, then the intersection check will always return false. Handlers are associative-- if a handler exists between two shapes, then `a.collidesWith(b)` will use the same handler as `b.collidesWith(a)`.
+
+## Creating an SweepHandler
+
+While standard intersection tests only allow us to see if a shape intersects with another at a single position, swept intersections allow us to see if an intersection occurs anywhere between a shape's current position, and the desired position. This is very useful if the shape is moving large distances every frame, so we don't need to worry about the shape 'jumping' over a wall.
+
+SweepHandlers are created in a similar way to intersection handlers, except that they use the SweepHandler class.
+
+```java
+ShapeIntersectionEngine.getInstance().addSweepHandler(Point.class, Rect.class, (result, point, velocity, rect) -> {
+	//Within this method, we must do the following things to the result parameter:
+	//Call result.clear(), which sets the sweep result to a default state where no intersection has occurred.
+	//Then, we test for swept intersection mathematically.
+	//If an intersection occurs, we need to set the following fields of the sweep result:
+	//1) distance - must be set to a value between 0-1 which describes where in the motion the intersection happens.
+	//2) shape - shape which is intersecting test shape (in this case it would be stored in the rect parameter)
+	//3) normal - normal vector of the intersection
+});
+```
+
+Currently swept intersections are only enabled between point-rect and rect-rect intersections, however additional tests can always be implemented by the engine user.
