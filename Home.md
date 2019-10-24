@@ -34,7 +34,7 @@ Documentation is very much a work-in-progress.
     * Components
         * [Component Registry](https://github.com/retrogamer500/no-idea-engine/wiki/Component-Registry)
     * Systems
-        * [system Registry](https://github.com/retrogamer500/no-idea-engine/wiki/System-Registry)
+        * [System Registry](https://github.com/retrogamer500/no-idea-engine/wiki/System-Registry)
 * [Alarms](https://github.com/retrogamer500/no-idea-engine/wiki/Alarms)
 
 ## Additional Notes
