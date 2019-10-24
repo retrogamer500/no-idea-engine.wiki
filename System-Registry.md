@@ -1,5 +1,5 @@
 ### CollisionSystem
-_uses AbstractCollisionComponent, AbstractPositionComponent_
+_requires AbstractCollisionComponent, AbstractPositionComponent_
 
 Abstract system which resolves collisions for the scene.
 Implementations:
@@ -7,6 +7,6 @@ Implementations:
 * SpacialPartitionCollisionSystem - Preferred implementation. Performs well with entities of uniform size, where the majority of entities do not move. Settings may be tweaked to optimize performance.
 
 ### StepRenderSystem
-_uses N/A_
+_requires N/A_
 
 System which calls the step and render method of each entity in the scene every step.
