@@ -1,5 +1,5 @@
 ### CollisionSystem
-_requires AbstractCollisionComponent, AbstractPositionComponent_
+_requires [AbstractPositionComponent](https://github.com/retrogamer500/no-idea-engine/wiki/Component-Registry#abstractpositioncomponent), [AbstractCollisionComponent](https://github.com/retrogamer500/no-idea-engine/wiki/Component-Registry#abstractcollisioncomponent)_
 
 Abstract system which resolves collisions for the scene.
 Implementations:
