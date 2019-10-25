@@ -1,6 +1,6 @@
 Below is a list of entity systems which the base engine contains. Additional systems can always be implemented by the game programmer.
 
-_Systems marked with an asterisk are added to Scene sub-classes unless explicitly unregistered_
+_Systems marked with an asterisk are added to Scene sub-classes by default unless explicitly unregistered_
 
 ### CollisionSystem
 _requires [AbstractPositionComponent](https://github.com/retrogamer500/no-idea-engine/wiki/Component-Registry#abstractpositioncomponent), [AbstractCollisionComponent](https://github.com/retrogamer500/no-idea-engine/wiki/Component-Registry#abstractcollisioncomponent)_
