@@ -40,3 +40,4 @@ Documentation is very much a work-in-progress.
 ## Additional Notes
 
 * [On Allocations](https://github.com/retrogamer500/no-idea-engine/wiki/On-Allocations)
+* Object Pooling
