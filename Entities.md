@@ -45,7 +45,7 @@ These methods are called by the scene and may be overridden in subclasses to imp
 * `endScene(G game, S scene)`: Called on every remaining entity when the scene finally ends.
 #### Entity-Component-System Methods
 * `addComponent(Component component)`: Adds a component to this entity.
-* `removeComponent(Component component)`: Removes a specific component from this entity.
+* `removeComponent(Class<? extends Component> component)`: Removes a specific component from this entity.
 * `getComponents()`: Returns an immutable map containing all the components.
 * `getComponent(Class<C> clazz)`: Retrieves a component, or null of it doesn't belong to this entity.
 #### Position Methods
