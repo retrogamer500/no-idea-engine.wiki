@@ -4,9 +4,7 @@ The most important methods to an entity are the [event methods](https://github.c
 
 Of course, entities are useless unless they have been added to the scene. So after calling the constructor on a new entity, remember to call `scene.add(entity)` in order to actually place the entity into the scene.
 ## Persistence
-An entity may be marked as persistent by calling `setPersistent(boolean persistent)`. When the game state changes, the entity will be added to a list of persistent entities maintained by the game. Then, when the next scene starts, as long as the entity's generics show that the entity can be added back into the scene, the entity will be placed into the new scene.
-
-If the next game state is not a scene or a scene that isn't compatible with the entity's generics, then the entity will not be added. It will instead sit on this list maintained by the game until the state gets changed to where the entity can be added back.
+An entity may be marked as persistent by calling `setPersistent(boolean persistent)`. Persistent entities are moved into the next scene if they are not destroyed when the scene changes.
 ## Collisions and Masks
 In order for this entity to collide and be collided with, it must have a collision mask. This can be set by calling either `setShape(Shape shape)`, or `createMaskFromSprite()`. For more information, check the wiki page on [shapes](https://github.com/retrogamer500/no-idea-engine/wiki/Shapes).
 ## Event Order and Depth
