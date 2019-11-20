@@ -18,6 +18,7 @@ Documentation is very much a work-in-progress.
         * [JavaScript](https://github.com/retrogamer500/no-idea-engine/wiki/JavaScript)
     * Scripted Entities
     * Cube Maps
+    * Properties
 * [Input](https://github.com/retrogamer500/no-idea-engine/wiki/Input)
 * Primitive Rendering
 * Game States
