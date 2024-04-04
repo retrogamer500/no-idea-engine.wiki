@@ -9,7 +9,7 @@ Documentation is very much a work-in-progress.
 * [Resources](https://github.com/retrogamer500/no-idea-engine/wiki/Resources)
     * Textures
     * Images
-    * Sprites
+    * [Sprites](https://github.com/retrogamer500/no-idea-engine/wiki/Sprites)
     * Fonts
     * Shaders
     * Models
